@@ -1,0 +1,23 @@
+[project]
+name = "custom-python-automation"
+version = "0.1.0"
+description = "Modular automation toolkit (e-commerce edition)"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "typer[all]>=0.12",
+  "python-dotenv>=1.0",
+  "pydantic>=2.8",
+  "pandas>=2.2",
+  "openpyxl>=3.1",
+  "pdfplumber>=0.11",
+  "requests>=2.32",
+  "beautifulsoup4>=4.12",
+  "rich>=13.7",
+]
+
+[project.scripts]
+cpa = "cpa.cli:app"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

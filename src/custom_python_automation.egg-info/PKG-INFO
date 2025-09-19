@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: custom-python-automation
+Version: 0.1.0
+Summary: Modular automation toolkit (e-commerce edition)
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: typer[all]>=0.12
+Requires-Dist: python-dotenv>=1.0
+Requires-Dist: pydantic>=2.8
+Requires-Dist: pandas>=2.2
+Requires-Dist: openpyxl>=3.1
+Requires-Dist: pdfplumber>=0.11
+Requires-Dist: requests>=2.32
+Requires-Dist: beautifulsoup4>=4.12
+Requires-Dist: rich>=13.7
